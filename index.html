@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Performance Monitoring System</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#6c5ce7">
+
+</head>
+
+<body class="login-bg">
+
+<!-- LOGIN PAGE -->
+<div id="loginPage">
+  <h2>Welcome</h2>
+  <p>Please enter your details</p>
+
+  <select id="role">
+    <option>Student</option>
+    <option>Teacher</option>
+  </select>
+
+  <input id="userId" placeholder="Roll No / Email">
+  <input id="password" type="password" placeholder="Password">
+
+  <div class="forgot">Forgot password?</div>
+  <button onclick="login()">Sign In</button>
+</div>
+
+<!-- STUDENT DASHBOARD -->
+<div class="dashboard hidden" id="studentDashboard">
+  <h2>Student Dashboard</h2>
+
+  <div class="tabs">
+    <button class="tabBtn active" onclick="showSection('marks',this)">Marks</button>
+    <button class="tabBtn" onclick="showSection('attendance',this)">Attendance</button>
+    <button class="tabBtn" onclick="showSection('assignments',this)">Assignments</button>
+  </div>
+
+  <!-- MARKS AREA -->
+  <div id="marksArea">
+    <div class="chart-box">
+      <canvas id="marksChart"></canvas>
+    </div>
+    <div id="marksSection" class="grid-box"></div>
+    <div id="riskCard" class="card"></div>
+    <div id="guideBox" class="card"></div>
+  </div>
+
+  <!-- ATTENDANCE AREA -->
+  <div id="attendanceArea" class="hidden">
+    <div class="chart-box">
+      <canvas id="attendanceChart"></canvas>
+    </div>
+    <div id="attendanceSection" class="grid-box"></div>
+  </div>
+
+  <!-- ASSIGNMENTS AREA -->
+  <div id="assignmentsArea" class="hidden">
+    <div id="assignmentsSection" class="card"></div>
+  </div>
+
+  <button onclick="sendReport()">Send Report to Parents</button>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<!-- TEACHER DASHBOARD -->
+<div class="dashboard hidden" id="teacherDashboard">
+  <h2>Teacher Dashboard</h2>
+  <button onclick="addStudent()">➕ Add Student</button>
+
+  <table id="studentsTable">
+    <thead>
+      <tr>
+        <th>Name</th><th>Roll</th><th>Batch</th><th>Action</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <button onclick="logout()">Logout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

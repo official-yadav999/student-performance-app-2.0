@@ -1,0 +1,261 @@
+body.login-bg{
+  background: url("picture.jpg") no-repeat center center fixed;
+  background-size: cover;
+  height:100vh;
+  margin:0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body{
+  margin:0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background:#111;
+  color:white;
+}
+
+.hidden{display:none}
+
+/* LOGIN */
+#loginPage{
+  width:380px;
+  padding:30px;
+  border-radius:14px;
+  position:absolute;
+  top:50%;
+  left:70px;
+  transform:translateY(-50%);
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(18px);
+  color:white;
+  border:1px solid rgba(255,255,255,0.2);
+}
+
+input,select,button{
+  width:100%;
+  padding:12px;
+  margin:8px 0;
+  border-radius:6px;
+  border:none;
+}
+
+button{
+  background:#6c5ce7;
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+/* DASHBOARD */
+.dashboard{
+  max-width:1100px;
+  margin:40px auto;
+  padding:25px;
+  border-radius:14px;
+  background:#000;
+}
+
+.tabs{
+  display:flex;
+  gap:8px;
+}
+
+.tabs button{
+  background:#333;
+}
+
+.tabs .active{
+  background:#6c5ce7;
+}
+
+.chart-box{
+  background:white;
+  padding:15px;
+  border-radius:10px;
+  margin-bottom:15px;
+}
+
+.card{
+  background:#1b1b1b;
+  padding:15px;
+  border-radius:8px;
+  margin:12px 0;
+}
+
+.grid-box{
+  display:grid;
+  grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+  gap:12px;
+}
+
+.subject-box{
+  background:#222;
+  padding:12px;
+  border-radius:8px;
+  text-align:center;
+  font-weight:bold;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+th,td{
+  padding:8px;
+  border-bottom:1px solid #333;
+  text-align:center;
+}
+/* ===== TEACHER DASHBOARD UI ===== */
+
+.teacher-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:20px;
+}
+
+.teacher-header h1{
+  margin:0;
+  color:#4da3ff;
+}
+
+.teacher-actions-top button{
+  margin-left:10px;
+  padding:10px 14px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.exportBtn{background:#00cec9;color:#000;}
+.logoutBtn{background:#222;color:#fff;border:1px solid #ff7675;}
+
+.teacher-controls{
+  display:flex;
+  justify-content:space-between;
+  margin:20px 0;
+}
+
+#searchInput{
+  width:60%;
+  padding:12px;
+  border-radius:8px;
+  border:none;
+}
+
+.addBtn{
+  background:#2ecc71;
+  border:none;
+  padding:12px 16px;
+  border-radius:8px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+#studentsTable{
+  width:100%;
+  margin-top:10px;
+  border-collapse:collapse;
+  background:#111;
+}
+
+#studentsTable th{
+  color:#6c5ce7;
+  padding:12px;
+  border-bottom:2px solid #6c5ce7;
+}
+
+#studentsTable td{
+  padding:10px;
+  text-align:center;
+  border-bottom:1px solid #333;
+}
+
+.status{
+  padding:6px 10px;
+  border-radius:20px;
+  font-weight:bold;
+  font-size:12px;
+}
+
+.safe{background:#2ecc71;}
+.warning{background:#f39c12;}
+.danger{background:#e74c3c;}
+
+.action-btn{
+  padding:6px 10px;
+  margin:2px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.viewBtn{background:#3498db;}
+.editBtn{background:#f1c40f;color:#000;}
+.deleteBtn{background:#e74c3c;}
+
+.summary-cards{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+  margin-top:25px;
+}
+
+.sum-card{
+  background:linear-gradient(135deg,#1e3c72,#2a5298);
+  padding:20px;
+  border-radius:12px;
+  text-align:center;
+}
+
+.sum-card span{
+  font-size:28px;
+  font-weight:bold;
+}
+/* === FIX LOGIN INPUT SIZES ONLY === */
+
+#loginPage input,
+#loginPage select,
+#loginPage button{
+  width:100%;
+  height:48px;
+  box-sizing:border-box;
+  border-radius:8px;
+  font-size:16px;
+}
+
+#loginPage input,
+#loginPage select{
+  padding:0 14px;
+}
+
+#loginPage button{
+  margin-top:10px;
+}
+/* === ASSIGNMENT UPLOAD FEATURE === */
+
+.upload-box{
+  border:2px dashed #6c5ce7;
+  padding:30px;
+  text-align:center;
+  border-radius:12px;
+  cursor:pointer;
+  margin-bottom:15px;
+}
+
+.upload-box:hover{
+  background:#1e1e1e;
+}
+
+.upload-box button{
+  width:120px;
+  margin-top:10px;
+}
+
+#uploadedAssignment{
+  margin-top:10px;
+  font-size:14px;
+  color:#00cec9;
+}
+
